@@ -33,8 +33,6 @@ I enjoy solving problems, exploring new technologies, and learning by building p
 
 ### 📊 Data Science & Machine Learning
 <p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Statistics-2E8B57?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Data_Preprocessing-20B2AA?style=for-the-badge" />
