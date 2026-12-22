@@ -81,12 +81,24 @@ I enjoy solving problems, exploring new technologies, and learning by building p
 | [AI Translator](https://github.com/srinidhi4317/AI-Translator-CodeAlpha-Task1) | AI-based translation |
 | [Webpage Builder](https://github.com/srinidhi4317/webpage-builder) | Web development |
 
-## 🌱 What I'm Learning Now
+## 🌱 Learning Roadmap
 
+### 📚 Currently Learning
 - Streamlit layouts, session state, forms, multipage apps, and deployment.
-- Machine learning concepts and practical implementation.
 - DSA and problem solving in C++.
-- Building and understanding AI-powered applications.
+- Machine learning fundamentals and statistics.
+
+### 🗺️ Topics I Plan to Learn
+- **Python for Data Science:** NumPy and Pandas.
+- **Data Analysis:** data cleaning, exploratory data analysis, and data visualization.
+- **R Programming:** R fundamentals and statistical analysis.
+- **Machine Learning:** regression, classification, clustering, model evaluation, and feature engineering.
+- **Deep Learning & AI:** neural networks, computer vision, NLP, and generative AI.
+- **Web Development:** HTML, CSS, JavaScript, and later React.
+- **AI Engineering:** APIs, LLMs, RAG, and AI agents.
+- **Software Development:** SQL, backend development, testing, and deployment.
+
+> These are learning goals, not skills I am claiming to have mastered. I'll update this roadmap as I make progress.
 
 ## 🎯 Goals
 
