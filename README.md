@@ -15,6 +15,13 @@ I enjoy solving problems, exploring new technologies, and learning by building p
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
+### 🌐 Web Development
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
 ### 🧠 DSA & Problem Solving
 <p>
   <img src="https://img.shields.io/badge/Arrays-6A5ACD?style=for-the-badge" />
@@ -45,6 +52,7 @@ I enjoy solving problems, exploring new technologies, and learning by building p
 
 ### 📖 Concepts I've Been Practising
 - **Python:** programming fundamentals, data types, control flow, collections, and functions.
+- **Web development:** exploring HTML, CSS, and JavaScript fundamentals.
 - **DSA:** arrays, sorting, two pointers, and sliding-window problem solving.
 - **Statistics & ML:** distributions, outliers, IQR, feature scaling, skewness, train/test splitting, entropy, Gini impurity, and information gain.
 - **Streamlit:** text elements, buttons, input widgets, selection widgets, and layouts.
