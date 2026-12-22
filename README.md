@@ -1,71 +1,99 @@
-# Hi, I'm Srinidhi 👋
+# Hey there! I'm Srinidhi 👋
 
-🎓 B.Tech Student | Aspiring AI/ML Engineer
+🎓 **B.Tech Student** · 💡 **Aspiring AI/ML Engineer** · 🌱 **Always Learning**
 
-I enjoy learning by building projects, solving problems, and understanding how things work. I'm currently strengthening my programming, DSA, machine learning, and app development skills.
-
-## 🔥 My Learning Journey
-
-- Building consistency through regular coding and project practice.
-- Practising Data Structures and Algorithms in C++.
-- Learning Streamlit by creating small applications and documenting each lesson.
-- Exploring machine learning concepts and applying them in projects.
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=srinidhi4317)](https://git.io/streak-stats)
-
-[![Srinidhi's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=srinidhi4317&theme=github-compact)](https://github.com/srinidhi4317)
-
-## 💻 Skills
-
-**Programming**
-- C++
-- Python
-
-**Problem Solving**
-- Data Structures and Algorithms
-- Arrays, two pointers, and sliding window fundamentals
-
-**Tools and Frameworks**
-- Streamlit
-- Git and GitHub
-
-**Currently exploring**
-- Machine Learning and AI
-- SQL and databases
-- Building interactive applications
-
-## 📚 Currently Learning
-
-- Streamlit: layouts, session state, forms, multipage apps, and deployment
-- Machine learning: data preprocessing, statistics, and decision trees
-- DSA: improving problem-solving skills with C++
-- Building and understanding practical AI-powered applications
-
-## 🚀 Projects
-
-Here are some of the projects on my GitHub:
-
-- [Streamlit Learning](https://github.com/srinidhi4317/streamlit_learning) — learning Streamlit step by step with code and notes.
-- [DSA with C++](https://github.com/srinidhi4317/DSA-with-Cpp) — practising data structures and algorithms.
-- [Stock Price Predictor](https://github.com/srinidhi4317/stock-price-predictor)
-- [SMS Spam Classifier](https://github.com/srinidhi4317/sms-spam-classifier)
-- [FAQ Chatbot](https://github.com/srinidhi4317/FAQ-Chatbot-CodeAlpha-Task2)
-- [AI Translator](https://github.com/srinidhi4317/AI-Translator-CodeAlpha-Task1)
-- [Webpage Builder](https://github.com/srinidhi4317/webpage-builder)
-
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=srinidhi4317&show_icons=true&hide_title=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srinidhi4317&layout=compact)
-
-## 🎯 Goals
-
-- Build strong foundations in AI and Machine Learning.
-- Improve DSA and problem-solving skills.
-- Prepare for GATE 2028.
-- Build useful projects and grow as a software developer.
+I enjoy solving problems, exploring new technologies, and learning by building projects. This profile is my journey as I grow in programming, software development, and AI/ML.
 
 ---
 
-⭐ Thanks for visiting my profile! I'm learning every day, one concept and one project at a time.
+## 🧰 Tech Stack & Skills
+
+### 👩‍💻 Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+### 🧠 DSA & Problem Solving
+<p>
+  <img src="https://img.shields.io/badge/Arrays-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Two_Pointers-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sliding_Window-9932CC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sorting-4169E1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Problem_Solving-FF8C00?style=for-the-badge" />
+</p>
+
+### 📊 Data Science & Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Statistics-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data_Preprocessing-20B2AA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Decision_Trees-228B22?style=for-the-badge" />
+</p>
+
+### 🌐 App Development & Tools
+<p>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+### 📖 Concepts I've Been Practising
+- **Python:** programming fundamentals, data types, control flow, collections, and functions.
+- **DSA:** arrays, sorting, two pointers, and sliding-window problem solving.
+- **Statistics & ML:** distributions, outliers, IQR, feature scaling, skewness, train/test splitting, entropy, Gini impurity, and information gain.
+- **Streamlit:** text elements, buttons, input widgets, selection widgets, and layouts.
+
+> I'm continuing to deepen these skills through practice. The badges represent technologies and topics I've worked with or am actively learning, not expert-level proficiency.
+
+---
+
+## 🔥 Learning Streak & GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=srinidhi4317&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srinidhi4317&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
+
+## 🚀 Projects & Learning Repositories
+
+| Project | What I'm exploring |
+|---|---|
+| [Streamlit Learning](https://github.com/srinidhi4317/streamlit_learning) | Learning Streamlit step by step with code and notes |
+| [DSA with C++](https://github.com/srinidhi4317/DSA-with-Cpp) | Practising DSA and coding problems |
+| [Stock Price Predictor](https://github.com/srinidhi4317/stock-price-predictor) | A machine-learning project |
+| [SMS Spam Classifier](https://github.com/srinidhi4317/sms-spam-classifier) | Text classification |
+| [FAQ Chatbot](https://github.com/srinidhi4317/FAQ-Chatbot-CodeAlpha-Task2) | Chatbot development |
+| [AI Translator](https://github.com/srinidhi4317/AI-Translator-CodeAlpha-Task1) | AI-based translation |
+| [Webpage Builder](https://github.com/srinidhi4317/webpage-builder) | Web development |
+
+## 🌱 What I'm Learning Now
+
+- Streamlit layouts, session state, forms, multipage apps, and deployment.
+- Machine learning concepts and practical implementation.
+- DSA and problem solving in C++.
+- Building and understanding AI-powered applications.
+
+## 🎯 Goals
+
+- Strengthen my foundations in AI and Machine Learning.
+- Become confident in DSA and problem solving.
+- Prepare for **GATE 2028**.
+- Build meaningful projects and grow as a software developer.
+
+---
+
+<p align="center">
+  <b>“Small steps every day lead to big achievements.”</b> ✨
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! 😊
+</p>
