@@ -59,6 +59,26 @@ I enjoy solving problems, exploring new technologies, and learning by building p
 
 ---
 
+
+
+### 🧠 Machine Learning — My Learning Journey
+
+I'm building my ML foundation step by step. Here's what I've studied so far:
+
+<details>
+<summary><b>✅ Completed learning topics</b></summary>
+
+- **AI, ML & Deep Learning:** introduction and differences between Artificial Intelligence, Machine Learning, and Deep Learning.
+- **Machine Learning workflow:** understanding the stages of an ML project, from defining a problem and preparing data to training and evaluating a model.
+- **Data visualization:** learning how different plots help explore and understand data, including histograms, box plots, scatter plots, bar charts, and line plots.
+- **Python for ML:** revising the Python fundamentals needed to start working with machine-learning concepts and code.
+
+</details>
+
+📚 **[Read my ML notes and beginner code examples](./ML-Learning/README.md)**
+
+> I'm currently learning the foundations. Supervised learning, unsupervised learning, NumPy, Pandas, and model-building topics will be added as I study and practise them.
+
 ## 🔥 Learning Streak & GitHub Activity
 
 <p align="center">
