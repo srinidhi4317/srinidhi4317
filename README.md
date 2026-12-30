@@ -7,12 +7,6 @@
 
 *Building intelligent applications • Training machine-learning models • Learning by creating*
 
-<a href="https://github.com/srinidhi4317">
-  <img src="https://img.shields.io/badge/GitHub-srinidhi4317-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-</a>
-<img src="https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-7B61FF?style=for-the-badge" alt="AI and machine learning focus" />
-<img src="https://img.shields.io/badge/Approach-Learn%20by%20Building-00A884?style=for-the-badge" alt="Learn by building" />
-
 </div>
 
 ---
@@ -25,6 +19,18 @@ I'm a developer exploring the world of **Artificial Intelligence and Machine Lea
 - 🛠️ Enjoy learning through practical projects and hands-on coding.
 - 📚 Strengthening my foundations in programming, data, mathematics, and ML.
 - 🚀 Working toward building reliable, real-world AI systems.
+
+<div align="center">
+
+<a href="https://github.com/srinidhi4317">
+  <img src="https://img.shields.io/badge/GitHub-srinidhi4317-6E40C9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
+<br/>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%26%20MACHINE%20LEARNING-FF4D6D?style=for-the-badge&logo= brain&logoColor=white" alt="Focus: AI and Machine Learning" />
+<br/>
+<img src="https://img.shields.io/badge/LEARNING-BUILDING%20AI%20APPLICATIONS-00B894?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Learning by building AI applications" />
+
+</div>
 
 ---
 
@@ -53,20 +59,19 @@ I'm a developer exploring the world of **Artificial Intelligence and Machine Lea
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Machine%20Learning-in%20progress-F7931E?style=flat-square" />
-<img src="https://img.shields.io/badge/Streamlit-in%20progress-FF4B4B?style=flat-square" />
-<img src="https://img.shields.io/badge/Statistics%20%26%20Math%20for%20ML-in%20progress-2E8B57?style=flat-square" />
-<img src="https://img.shields.io/badge/SQL-in%20progress-4479A1?style=flat-square" />
-<img src="https://img.shields.io/badge/Deep%20Learning-in%20progress-8A2BE2?style=flat-square" />
-<img src="https://img.shields.io/badge/PyTorch-in%20progress-EE4C2C?style=flat-square" />
+<img src="https://img.shields.io/badge/01-MACHINE%20LEARNING-FF7A00?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
+<br/>
+<img src="https://img.shields.io/badge/02-STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+<br/>
+<img src="https://img.shields.io/badge/03-STATISTICS%20%26%20MATH%20FOR%20ML-16A085?style=for-the-badge&logo=wolframmathematica&logoColor=white" alt="Statistics and mathematics for ML" />
+<br/>
+<img src="https://img.shields.io/badge/04-SQL-2980B9?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<br/>
+<img src="https://img.shields.io/badge/05-DEEP%20LEARNING-8E44AD?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
+<br/>
+<img src="https://img.shields.io/badge/06-PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
 
 </div>
-
-- Machine Learning fundamentals and model-building concepts
-- Statistics and mathematics for ML
-- SQL and data querying
-- Streamlit application development
-- Deep Learning and PyTorch
 
 ---
 
@@ -92,28 +97,47 @@ These are topics I plan to study next. They are learning goals, not skills I'm c
 <details>
 <summary><b>🤖 Generative AI & LLM Engineering</b></summary>
 
-- LLMs and Generative AI
-- Prompt Engineering
-- Embeddings and Vector Databases
-- RAG (Retrieval-Augmented Generation)
-- AI Agents and LangGraph
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-LLMs%20%26%20GENERATIVE%20AI-7B2FF7?style=for-the-badge" alt="LLMs and Generative AI" />
+<br/>
+<img src="https://img.shields.io/badge/02-PROMPT%20ENGINEERING-E84393?style=for-the-badge" alt="Prompt Engineering" />
+<br/>
+<img src="https://img.shields.io/badge/03-EMBEDDINGS%20%26%20VECTOR%20DATABASES-0984E3?style=for-the-badge" alt="Embeddings and Vector Databases" />
+<br/>
+<img src="https://img.shields.io/badge/04-RAG-00B894?style=for-the-badge" alt="RAG" />
+<br/>
+<img src="https://img.shields.io/badge/05-AI%20AGENTS%20%26%20LANGGRAPH-E17055?style=for-the-badge" alt="AI Agents and LangGraph" />
+
+</div>
 
 </details>
 
 <details>
 <summary><b>⚙️ AI Systems & Deployment</b></summary>
 
-- Model Evaluation and MLOps
-- FastAPI and Docker
-- Advanced AI Systems and Multimodal AI
+<div align="center">
+
+<img src="https://img.shields.io/badge/06-MODEL%20EVALUATION%20%26%20MLOPS-2D98DA?style=for-the-badge" alt="Model Evaluation and MLOps" />
+<br/>
+<img src="https://img.shields.io/badge/07-FASTAPI%20%26%20DOCKER-20BF6B?style=for-the-badge" alt="FastAPI and Docker" />
+<br/>
+<img src="https://img.shields.io/badge/08-ADVANCED%20%26%20MULTIMODAL%20AI-8854D0?style=for-the-badge" alt="Advanced AI Systems and Multimodal AI" />
+
+</div>
 
 </details>
 
 <details>
 <summary><b>🧪 Open-Source Models & Fine-Tuning</b></summary>
 
-- Hugging Face and Open-Source Models
-- Fine-Tuning LLMs
+<div align="center">
+
+<img src="https://img.shields.io/badge/09-HUGGING%20FACE%20%26%20OPEN%20SOURCE-FF9F43?style=for-the-badge" alt="Hugging Face and Open-Source Models" />
+<br/>
+<img src="https://img.shields.io/badge/10-FINE--TUNING%20LLMs-EB3B5A?style=for-the-badge" alt="Fine-Tuning LLMs" />
+
+</div>
 
 </details>
 
@@ -123,16 +147,16 @@ These are topics I plan to study next. They are learning goals, not skills I'm c
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=srinidhi4317&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srinidhi4317&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=srinidhi4317&show_icons=true&theme=radical&hide_border=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srinidhi4317&layout=compact&theme=radical&hide_border=true" alt="Most used languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=srinidhi4317&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=srinidhi4317&theme=radical&hide_border=true" alt="GitHub contribution streak" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=srinidhi4317&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=srinidhi4317&theme=redical&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
