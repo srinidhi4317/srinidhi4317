@@ -42,7 +42,10 @@ I'm a developer exploring the world of **Artificial Intelligence and Machine Lea
 <img src="https://skillicons.dev/icons?i=python,c,html,css,js" alt="Python, C, HTML, CSS and JavaScript" />
 
 ### Data & Development Tools
-<img src="https://skillicons.dev/icons?i=numpy,pandas,git,github" alt="NumPy, Pandas, Git and GitHub" />
+<img src="https://skillicons.dev/icons?i=pandas,git,github" alt="Pandas, Git and GitHub" />
+<br/>
+<img src="https://img.shields.io/badge/Matplotlib-Data%20Visualization-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Streamlit-App%20Development-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 
 </div>
 
@@ -50,7 +53,8 @@ I'm a developer exploring the world of **Artificial Intelligence and Machine Lea
 |---|---|
 | Programming | Python, C |
 | Web development | HTML, CSS, JavaScript |
-| Data handling | NumPy, Pandas |
+| Data analysis & visualization | Pandas, Matplotlib |
+| App development | Streamlit (fundamentals) |
 | Version control | Git, GitHub |
 
 ---
